@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadanie2._1.MainPage">
+
+    <Grid>
+        <Image Source="plane.jpg" Aspect="AspectFill"/>
+    
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+           >
+
+                <Label
+                Text="Rezerwacja Lotu"
+                FontSize="24"
+                TextColor="LightBlue"
+                HorizontalOptions="Center"
+                />
+                <Entry 
+                x:Name="Entry1"
+                Placeholder="Miejsce wylotu"
+                    PlaceholderColor="black"
+                HorizontalOptions="Center"
+                BackgroundColor="LightGray"
+                TextColor="Black"
+                />
+
+                <Entry 
+                x:Name="Entry2"
+                Placeholder="Miejsce przylotu"
+                    PlaceholderColor="Black"
+                    BackgroundColor="LightGray"
+                HorizontalOptions="Center"
+                TextColor="Black"/>
+
+
+                <Entry
+   x:Name="Entry3"
+   Placeholder="Wybierz datę odlotu"
+                    PlaceholderColor="Black"
+                    BackgroundColor="LightGray"
+                           HorizontalOptions="Center"
+   TextColor="Black"
+                   IsVisible="True"
+   />
+                <DatePicker
+               x:Name="dpDate1"
+               HorizontalOptions="Center"
+                   IsVisible="False"
+                  
+                   
+               />
+
+                <Entry 
+    x:Name="Entry4"
+    Placeholder="Podaj datę powrotu"
+                    PlaceholderColor="Black"
+                    BackgroundColor="LightGray"
+                    HorizontalOptions="Center"
+    TextColor="Black"
+    />
+                <DatePicker
+    x:Name="dpDate" 
+    HorizontalOptions="Center"
+                    IsVisible="False"
+                    
+    />
+
+                <Entry
+                x:Name="passenger"
+                Placeholder="Pasarzerowie: "
+                PlaceholderColor="Black"
+                BackgroundColor="LightGray"
+                Keyboard="Numeric"
+                HorizontalOptions="Center"
+                TextColor="Black"
+                />
+            <Button
+                Text="Szukaj"
+                Clicked="OnSearchButton"
+                HorizontalOptions="Center"
+                BackgroundColor="DeepPink"
+                TextColor="White"
+                
+                />
+
+                <HorizontalStackLayout>
+                    <Label
+    x:Name="resultat"
+    BackgroundColor="#80FFFFFF"
+    TextColor="black"
+    IsVisible="False"
+    />
+                </HorizontalStackLayout>
+            
+    </VerticalStackLayout>
+    </ScrollView>
+    </Grid>
+</ContentPage>
